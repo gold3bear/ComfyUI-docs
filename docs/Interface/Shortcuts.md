@@ -1,29 +1,29 @@
-# Shortcuts
+# 快捷键
 
-ComfyUI comes with the following shortcuts you can use to speed up your workflow:
+ComfyUI提供了以下快捷键，您可以使用它们来加快工作流程：
 
-| Keybind              | Explanation                                                    |
-| -------------------- | -------------------------------------------------------------- |
-| ++ctrl+enter++       | Queue up current graph for generation                          |
-| ++ctrl+shift+enter++ | Queue up current graph as first for generation                 |
-| ++ctrl+s++           | Save workflow                                                  |
-| ++ctrl+o++           | Load workflow                                                  |
-| ++ctrl+a++           | Select all nodes                                               |
-| ++ctrl+m++           | Mute/unmute selected nodes                                     |
-| ++delete++           | Delete selected nodes                                          |
-| ++backspace++        | Delete selected nodes                                          |
-| ++ctrl+delete++      | Delete the current graph                                       |
-| ++ctrl+backspace++   | Delete the current graph                                       |
-| ++space++            | Move the canvas around when held and moving the cursor         |
-| ++ctrl+lbutton++     | Add clicked node to selection                                  |
-| ++shift+lbutton++    | Add clicked node to selection                                  |
-| ++ctrl+c++           | Copy selected nodes                                            |
-| ++ctrl+v++           | Paste selected nodes while severing connections                |
-| ++ctrl+shift+v++     | Paste selected nodes while maintaining incoming connections    |
-| ++shift+lbutton++    | Hold and drag to move multiple selected nodes at the same time |
-| ++ctrl+d++           | Load default graph                                             |
-| ++q++                | Toggle visibility of the queue                                 |
-| ++h++                | Toggle visibility of history                                   |
-| ++r++                | Refresh graph                                                  |
-| 2 X ++lbutton++      | Double click to open node quick search palette                 |
-| ++rbutton++          | Open node menu                                                 |
+| 快捷键                | 说明                                                         |
+| -------------------- | ------------------------------------------------------------ |
+| ++ctrl+enter++       | 将当前图形排入生成队列                                       |
+| ++ctrl+shift+enter++ | 将当前图形作为第一个排入生成队列                             |
+| ++ctrl+s++           | 保存工作流                                                   |
+| ++ctrl+o++           | 载入工作流                                                   |
+| ++ctrl+a++           | 选择所有节点                                                 |
+| ++ctrl+m++           | 静音/取消静音所选节点                                        |
+| ++delete++           | 删除所选节点                                                 |
+| ++backspace++        | 删除所选节点                                                 |
+| ++ctrl+delete++      | 删除当前图形                                                 |
+| ++ctrl+backspace++   | 删除当前图形                                                 |
+| ++space++            | 按住并移动光标时移动画布                                     |
+| ++ctrl+lbutton++     | 将点击的节点添加到选择                                       |
+| ++shift+lbutton++    | 将点击的节点添加到选择                                       |
+| ++ctrl+c++           | 复制所选节点                                                 |
+| ++ctrl+v++           | 粘贴所选节点同时断开连接                                     |
+| ++ctrl+shift+v++     | 粘贴所选节点同时保持传入连接                                 |
+| ++shift+lbutton++    | 按住并拖动以同时移动多个所选节点                             |
+| ++ctrl+d++           | 载入默认图形                                                 |
+| ++q++                | 切换队列的可见性                                             |
+| ++h++                | 切换历史记录的可见性                                         |
+| ++r++                | 刷新图形                                                     |
+| 2 X ++lbutton++      | 双击打开节点快速搜索调色板                                   |
+| ++rbutton++          | 打开节点菜单                                                 |

@@ -1,28 +1,42 @@
-# Load Image (as Mask)
+# 加载图片（作为遮罩）
 
 ![Load Image (as Mask) node](media/LoadImageAsMask.svg){ align=right width=450 }
 
-The Load Image (as Mask) node can be used to load a channel of an image to use as a mask. Images can be uploaded by starting the file dialog or by dropping an image onto the node. Once the image has been uploaded they can be selected inside the node.
+加载图片（作为遮罩）节点可以用来加载图片的某个通道并将其作为遮罩使用。图片可以通过启动文件对话框上传，或者直接拖拽到节点上。一旦图片上传，就可以在节点内部选择使用。
 
 !!! info
-    by default images will be uploaded to the input folder of ComfyUI
+    默认情况下，图片会被上传到ComfyUI的输入文件夹
 
-## inputs
+## 输入
 
 `image`
 
-:   The name of the image to be converted to a mask.
+:   要转换为遮罩的图片的名称。
 
 `channel`
 
-:   The channel of the image to be used as mask.
+:   要用作遮罩的图片的通道。
 
-## outputs
+## 输出
 
 `MASK`
 
-:   The mask created from the image channel.
+:   从图片通道创建的遮罩。
 
-## example
+## 实例
 
-example usage text with workflow image
+加载图片作为遮罩的节点在您需要基于现有图像创建遮罩时非常有用，尤其是当图像的某个区域有独特的颜色或亮度时，可以通过该颜色或亮度区分进行遮罩。以下是一个简单的使用案例：
+
+在此工作流中，我们有一个图像，其中某个区域我们想要进行特殊处理（例如应用特效、调整或变换），而不影响图像的其他部分。
+
+1. 使用“加载图片（作为遮罩）”节点，选择您的图片文件。
+2. 在“通道”选项中，选择一个特定的颜色通道（红色、绿色、蓝色或透明度），这取决于您的图片和需要遮罩的区域。例如，如果需要遮罩的区域在红色通道上有高亮度，则选择红色通道。
+3. 将此节点的输出连接到下一个处理节点的遮罩输入，例如，一个应用特效的节点。
+
+现在，您的特效或处理将只应用于基于所选图片通道生成的遮罩的区域。
+
+<div style="overflow: hidden;">
+<img src="../../media/loadImageAsMaskExample.png" style="transform: scale(1.2) translate(-5%, 15%);">
+</div>
+
+这种方法提供了一种简便的方式，通过现有图片快速创建遮罩，无需手动绘制复杂的遮罩形状。

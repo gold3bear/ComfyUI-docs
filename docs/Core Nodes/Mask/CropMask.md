@@ -1,40 +1,51 @@
-# Crop Mask
+# 裁剪遮罩
 
 ![Crop Mask node](media/CropMask.svg){ align=right width=450 }
 
-The Crop Mask node can be used to crop a mask to a new shape.
+裁剪遮罩节点用于将遮罩裁剪为新的形状。通过定义裁剪区域的尺寸和坐标，你可以精确控制保留遮罩的哪一部分。
 
 !!! info
-    The origin of the coordinate system in ComfyUI is at the top left corner.
+    在ComfyUI中，坐标系的原点位于左上角。
 
-## inputs
+## 输入
 
 `mask`
 
-:   The mask to be cropped.
+:   要裁剪的遮罩。
 
 `width`
 
-:   The width of the area in pixels.
+:   裁剪区域的宽度，以像素为单位。
 
 `height`
 
-:   The height of the area in pixels.
+:   裁剪区域的高度，以像素为单位。
 
 `x`
 
-:   The x coordinate of the area in pixels.
+:   裁剪区域的x坐标，以像素为单位。
 
 `y`
 
-:   The y coordinate of the area in pixels.
+:   裁剪区域的y坐标，以像素为单位。
 
-## outputs
+## 输出
 
 `MASK`
 
-:   The cropped mask.
+:   被裁剪后的遮罩。
 
-## example
+## 示例
 
-example usage text with workflow image
+裁剪遮罩是图像编辑中常用的一项功能，它可以帮助你从一个大的遮罩中精确地选出你需要的部分。以下是如何使用裁剪遮罩节点的一个简单示例：
+
+1. 将你想要裁剪的遮罩连接到`mask`输入。
+2. 设置`width`和`height`来确定裁剪区域的尺寸。
+3. 通过`x`和`y`输入来定位裁剪区域的左上角起始点。
+4. 节点将输出一个新的、按照你指定参数裁剪过的遮罩。
+
+<div style="overflow: hidden;">
+<img src="../../media/cropMaskExample.png" style="transform: scale(1.2) translate(-5%, 15%);">
+</div>
+
+此裁剪遮罩可用于去除不需要的部分，或者将焦点集中在遮罩的特定区域。
