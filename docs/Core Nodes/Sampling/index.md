@@ -1,3 +1,3 @@
-# Sampling
+# 采样
 
-The sampling nodes provide a way to denoise latent images using a diffusion model. For an overview of the available schedules and samplers, see [here](./samplers.md)
+采样节点提供了一种使用扩散模型对潜在图像进行去噪的方法。有关可用的时间表和采样器的概览，请参见[这里](./samplers.md)

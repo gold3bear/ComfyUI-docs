@@ -1,15 +1,15 @@
-# Text Prompts
+# Textprompts 文本提示
 
-ComfyUI Provides a variety of ways to finetune your prompts to better reflect your intention.
+ComfyUI 提供了多种方式来微调您的提示，以更好地反映您的意图。
 
-## up and down weighting
+## 提高和降低权重
 
-The importance of parts of the prompt can be up or down-weighted by enclosing the specified part of the prompt in brackets using the following syntax: `(prompt:weight)`. E.g. if we have a prompt `flowers inside a blue vase` and we want the diffusion model to empathize the flowers we could try reformulating our prompt into: `(flowers:1.2) inside a blue vase`. Nested loops multiply the weights inside them, e.g. in the prompt `((flowers:1.2):.5) inside a blue vase` flowers end up with a weight of 0.6. Using only brackets without specifying a weight is shorthand for `(prompt:1.1)`, e.g. `(flower)` is equal to `(flower:1.1)`. To use brackets inside a prompt they have to be escaped, e.g. `\(1990\)`. ComfyUI can also add the appropriate weighting syntax for a selected part of the prompt via the keybinds ++ctrl+arrow-up++ and ++ctrl+arrow-down++. The amount by which these shortcuts up or down-weight can be adjusted in the settings.
+通过使用以下语法将提示的指定部分括在括号中，可以提高或降低提示部分的重要性：`(prompt:weight)`。例如，如果我们有一个提示 `flowers inside a blue vase`，并且我们希望扩散模型强调花卉，我们可以尝试将我们的提示改写为：`(flowers:1.2) inside a blue vase`。嵌套循环会相乘它们内部的权重，例如在提示 `((flowers:1.2):.5) inside a blue vase` 中，花朵最终获得 0.6 的权重。仅使用括号而不指定权重是 `(prompt:1.1)` 的简写，例如 `(flower)` 等于 `(flower:1.1)`。要在提示中使用括号，它们必须被转义，例如 `\(1990\)`。ComfyUI 也可以通过快捷键 ++ctrl+arrow-up++ 和 ++ctrl+arrow-down++ 为提示的选定部分添加适当的加权语法。这些快捷方式提高或降低权重的量可以在设置中调整。
 
-## using textual inversion embeddings
+## 使用文本反转嵌入
 
-Textual inversions are custom made CLIP embeddings that embody certain concepts. Textual inversions can be referenced inside a prompt by use the following syntax: `embedding:name` where name is the name of the embedding file.
+文本反转是定制的 CLIP 嵌入，体现了某些概念。可以通过使用以下语法在提示中引用文本反转：`embedding:name`，其中 name 是嵌入文件的名称。
 
-## adding random choices
+## 添加随机选择
 
-It is possible to let ComfyUI choose random parts of a prompt when it is queued up using the following syntax `{choice1|choice2|...}`. E.g. if we want ComfyUI to randomly select one of a set of colors we can add the following to our prompt: `{red|blue|yellow|green}`.
+可以让 ComfyUI 在排队时使用以下语法随机选择提示的某些部分：`{choice1|choice2|...}`。例如，如果我们想让 ComfyUI 随机选择一组颜色中的一种，我们可以在我们的提示中添加以下内容：`{red|blue|yellow|green}`。

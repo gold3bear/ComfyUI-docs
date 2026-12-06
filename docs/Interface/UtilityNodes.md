@@ -1,18 +1,18 @@
-# Utility Nodes
+# UtilityNodes 实用节点
 
-ComfyUI comes with a set of nodes to help manage the graph.
+ComfyUI附带了一组节点，帮助管理图形。
 
-## Reroute
+## Reroute 重新路由
 
-![Reroute node](media/Reroute.svg){ align=right width=200 }
+![Reroute 重新路由节点](media/Reroute.svg){ align=right width=200 }
 
-The Reroute node can be used to reroute links, this can be useful for organizing your workflows.
+重新路由节点可用于重新路由链接，这对于组织您的工作流程很有用。
 
-!!! tip
-    the in and output on the reroute node can also be positioned vertically
+!!! 提示
+    重新路由节点上的输入和输出也可以垂直放置
 
-## Primitive
+## Primitive 原始
 
-![Primitive node](media/Primitive.svg){ align=right width=450 }
+![Primitive 原始节点](media/Primitive.svg){ align=right width=450 }
 
-The Primitive node can be used to...
+原始节点可以用于...

@@ -1,80 +1,80 @@
-# KSampler Advanced
+# KSampler 高级
 
-![KSampler Advanced node](media/KSamplerADV.svg){ align=right width=450 }
+![KSampler Advanced节点](media/KSamplerADV.svg){ align=right width=450 }
 
-The KSampler Advanced node is the more advanced version of the [KSampler](KSampler.md) node. While the KSampler node always adds noise to the latent followed by completely denoising the noised up latent, the KSampler Advanced node provides extra settings to control this behavior. The KSampler Advanced node can be told not to add noise into the latent with the `add_noise` setting. It can also be made to return partially denoised images via the `return_with_leftover_noise` setting. Unlike the KSampler node, this node does not have a `denoise` setting but this process is instead controlled by the `start_at_step` and `end_at_step` settings. This makes it possible to e.g. hand over a partially denoised latent to a separate KSampler Advanced node to finish the process.
+KSampler Advanced节点是[KSampler](KSampler.md)节点的更高级版本。尽管KSampler节点总是向潜像中添加噪声，然后完全去除加噪后的潜像，但KSampler Advanced节点提供了额外的设置来控制这种行为。可以通过`add_noise`设置告诉KSampler Advanced节点不向潜像中添加噪声。它还可以通过`return_with_leftover_noise`设置返回部分去噪后的图像。与KSampler节点不同，此节点没有`denoise`设置，但这个过程是由`start_at_step`和`end_at_step`设置控制的。这使得例如将部分去噪的潜在图像交给另一个KSampler Advanced节点来完成过程成为可能。
 
-!!! tip
+!!! 提示
 
-    Given that `end_at_step >= steps` a KSampler Advanced node will denoise a latent in the exact same way a KSampler node would with a `denoise` setting of:
+    假设`end_at_step >= steps`，KSampler Advanced节点将以与KSampler节点具有以下`denoise`设置的完全相同的方式去噪潜像：
 
     `denoise = (steps - start_at_step) / steps`
 
-## inputs
+## 输入
 
 `Model`
 
-:   The model used for denoising
+:   用于去噪的模型
 
 `Positive`
 
-:   The positive conditioning.
+:   正面调节。
 
 `Negative`
 
-:   The negative conditioning.
+:   负面调节。
 
 `latent_image`
 
-:   The latent that will be denoised.
+:   将被去噪的潜像。
 
 `add_noise`
 
-:   Wether or not to add noise to the latent before denoising. When enabled the node will inject noise appropriate for the given start step.
+:   是否在去噪前向潜像中添加噪声。启用时，节点将为给定的起始步骤注入适当的噪声。
 
 `seed`
 
-:   The random seed used in creating the noise.
+:   用于创建噪声的随机种子。
 
 `control_after_generate`
 
-:   Provides the ability to change the seed number described above after each prompt. the node can `randomize`, `increment`, `decrement` or keep the seed number `fixed`.
+:   提供在每个提示后更改上述种子号的能力。节点可以`randomize`、`increment`、`decrement`或保持种子号`fixed`。
 
 `steps`
 
-:   The number of steps in the schedule. The more steps the sampler is allowed to make the more accurate the result will be. See the [samplers](samplers.md) page for good guidelines on how to pick an appropriate number of steps.
+:   计划中的步骤数。允许采样器进行的步骤越多，结果就越准确。有关如何选择适当步骤数的好的指导方针，请参见[samplers](samplers.md)页面。
 
 `cfg`
 
-:   The classifier free guidance(cfg) scale determines how aggressive the sampler should be in realizing the content of the prompts in the final image. Higher scales force the image to better represent the prompt, but a scale that is set too high will negatively impact the quality of the image.
+:   无分类器指导(cfg)比例决定了采样器在实现提示内容到最终图像中应该有多积极。更高的比例迫使图像更好地代表提示，但设置过高的比例会对图像的质量产生负面影响。
 
 `sampler_name`
 
-:   Which sampler to use, see the [samplers](samplers.md) page for more details on the available samplers.
+:   要使用的采样器，有关可用采样器的更多详细信息，请参见[samplers](samplers.md)页面。
 
 `scheduler`
 
-:   The type of schedule to use, see the [samplers](samplers.md) page for more details on the available schedules.
+:   要使用的计划类型，有关可用计划的更多详细信息，请参见[samplers](samplers.md)页面。
 
 `start_at_step`
 
-:   Determines at which step of the schedule to start the denoising process.
+:   确定在计划的哪一步开始去噪过程。
 
 `end_at_step`
 
-:   Determines at which step of the schedule to end denoising. When this settings exceeds `steps` the schedule ends at `steps` instead
+:   确定在哪一步结束去噪。当此设置超过`steps`时，计划将在`steps`处结束
 
 `return_with_leftover_noise`
 
-:   When disabled the KSampler Advanced will attempt to completely denoise the latent in the final step. Depending on how many steps in the schedule are skipped by this, the output can be inaccurate and of lower quality.
+:   禁用时，KSampler Advanced将尝试在最后一步完全去除潜像中的噪声。根据此操作跳过计划中的多少步骤，输出可能不准确且质量较低。
 
 
-## outputs
+## 输出
 
 `LATENT`
 
-:   the denoised latent.
+:   去噪后的潜像。
 
-## example
+## 示例
 
-Under construction
+正在建设中

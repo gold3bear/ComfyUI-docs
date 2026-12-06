@@ -1,27 +1,27 @@
-# Save File Formatting
+# 保存文件格式
 
-It can be hard to keep track of all the images that you generate. To help with organizing your images you can pass specially formatted strings to an output node with a `file_prefix` widget.
+跟踪你生成的所有图片可能会很困难。为了帮助组织您的图像，您可以向带有 `file_prefix` 小部件的输出节点传递特殊格式的字符串。
 
-## Search and replace strings
+## 查找和替换字符串
 
-To automatically insert the values of certain node widgets into the file name the following syntax can be used: `%node_name.widget_name%` e.g. if we wish to store images on a per resolution bases we could provide the node with the following string: `%Empty Latent Image.width%x%Empty Latent Image.height%/image`. These string will then be replaced by the specified node values.
+为了自动将某些节点小部件的值插入到文件名中，可以使用以下语法：`%node_name.widget_name%`。例如，如果我们希望基于每个分辨率存储图像，我们可以向节点提供以下字符串：`%Empty Latent Image.width%x%Empty Latent Image.height%/image`。这些字符串将被指定的节点值替换。
 
-## Renaming nodes for search and replace
+## 重命名节点以进行搜索和替换
 
-At times node names might be rather large or multiple nodes might share the same name. In these cases one can specify a specific name in the node option menu under `properties>Node name for S&R`
+有时，节点名称可能相当大，或者多个节点可能共享相同的名称。在这些情况下，可以在节点选项菜单下的 `properties>Node name for S&R` 中指定一个特定的名称。
 
-![Save Image node](media/SR.png){ width=700 }
+![保存图像节点](media/SR.png){ width=700 }
 
-## Date time strings
+## 日期时间字符串
 
-ComfyUI can also inset date information with `%date:FORMAT%` where format recognizes the following specifiers:
+ComfyUI 也可以插入日期信息，格式为 `%date:FORMAT%`，其中格式识别以下说明符：
 
-| specifier      | description |
-| -------------- | ----------- |
-| `d` or `dd`    | day         |
-| `M` or `MM`    | month       |
-| `yy` or `yyyy` | year        |
-| `h` or `hh`    | hour        |
-| `m` or `mm`    | minute      |
-| `s` or `ss`    | second      |
+| 说明符         | 描述       |
+| -------------- | ---------- |
+| `d` 或 `dd`    | 日         |
+| `M` 或 `MM`    | 月         |
+| `yy` 或 `yyyy` | 年         |
+| `h` 或 `hh`    | 小时       |
+| `m` 或 `mm`    | 分钟       |
+| `s` 或 `ss`    | 秒         |
 

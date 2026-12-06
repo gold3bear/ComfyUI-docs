@@ -1,21 +1,35 @@
-# Invert Mask
+# 反转遮罩
 
 ![Invert Mask node](media/InvertMask.svg){ align=right width=450 }
 
-The Invert Mask node can be used to invert a mask.
+反转遮罩节点用于反转一个遮罩，将原本的掩盖区域转换为非掩盖区域，反之亦然。这在您希望改变遮罩影响区域时非常有用。
 
-## inputs
+## 输入
 
 `mask`
 
-:   The mask to be inverted.
+:   需要被反转的遮罩。
 
-## outputs
+## 输出
 
 `MASK`
 
-:   The inverted mask.
+:   被反转后的遮罩。
 
-## example
+## 实例
 
-example usage text with workflow image
+反转遮罩节点在各种情境下都非常有用，尤其是当您希望对图像的不同部分应用不同的效果或处理时。以下是一个简单的使用案例：
+
+在这个工作流中，我们首先加载一个遮罩，该遮罩原本是为了保护图像的一个区域而创建的。但在某一步骤，我们决定想对原本被保护的区域应用某种效果（比如去噪或滤镜），同时保持原本未被保护的区域不变。这时，我们就可以使用反转遮罩节点。
+
+1. 加载您原本的遮罩到工作流。
+2. 将遮罩连接到“反转遮罩”节点的输入端。
+3. 将“反转遮罩”节点的输出连接到您的图像处理节点（比如 KSampler）。
+
+现在，原本被保护的区域将接受处理，而其他区域则保持不变。
+
+<div style="overflow: hidden;">
+<img src="../../media/invertMaskExample.png" style="transform: scale(1.2) translate(-5%, 15%);">
+</div>
+
+通过使用反转遮罩节点，您能轻松地在不同的图像编辑阶段切换受影响的区域，无需创建和加载多个遮罩文件。
